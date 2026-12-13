@@ -66,3 +66,4 @@ Open the Layers panel on the right side of the viewport. Each brush session can 
 Maxon Forger is a product of Maxon Computer GmbH. Windows is a trademark of Microsoft Corporation. All other product names and logos belong to their respective owners.
 
 <!-- m:f81c12d69d -->
+
